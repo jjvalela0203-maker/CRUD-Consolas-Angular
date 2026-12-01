@@ -1,0 +1,27 @@
+.modal-exterior{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-interior{
+  background: white ;
+  border-radius: 10px;
+  border: 2px,solid,red;
+  max-width: 350px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0);
+  padding: 15px;
+}
+
+button {
+  border-radius: 25px;
+  border: 2px, outset, red ;
+  margin: 0 15px 0;
+}

@@ -1,0 +1,14 @@
+<div class="modal-exterior">
+  <div class = "modal-interior">
+  <h3>Nuevo Producto</h3>
+
+  <input #nombreInput type="text" placeholder="Nombre del producto" />
+  <br><br>
+
+  <input #precioInput type="number" placeholder="Precio" />
+  <br><br>
+
+  <button (click)="guardar(nombreInput.value, precioInput.value)">Guardar</button>
+  <button (click)="cancelar.emit()">Cancelar</button>
+  </div>
+</div>

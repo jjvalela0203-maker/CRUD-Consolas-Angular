@@ -1,0 +1,5 @@
+button {
+  border-radius: 25px;
+  border: 2px, outset, red ;
+  margin: 15px;
+}

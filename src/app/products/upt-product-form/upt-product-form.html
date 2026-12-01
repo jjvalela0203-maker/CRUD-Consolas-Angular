@@ -1,0 +1,14 @@
+<div class = "modal-exterior" (click)="cancelar.emit()">
+  <div class = "modal-interior" (click)="$event.stopPropagation()">
+    <h3>Editar Producto: {{ producto().name }}</h3>
+
+    <input #nombreInput type="text" [value]="producto().name" />
+    <br><br>
+
+    <input #precioInput type="number" [value]="producto().price" />
+    <br><br>
+
+    <button (click)="guardar(nombreInput.value, precioInput.value)">Actualizar</button>
+    <button (click)="cancelar.emit()">Cancelar</button>
+  </div>
+</div>
